@@ -1,0 +1,1 @@
+The patch notes window shows the latest patch notes. On the left side you can select the version you want to see the patch notes for. Clicking on "See all changes on Github" will open the Github page for the selected version.
