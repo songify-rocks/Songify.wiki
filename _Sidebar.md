@@ -1,5 +1,5 @@
 Table of Contents for Songify v.1.3.9
-- [Getting Started](#getting-started)
+- [Getting Started](https://github.com/songify-rocks/Songify/wiki/Getting-Started)
   - [Exploring the App](#exploring-the-app)
     - [Main Window](#main-window)
       - [Menus](#menus)
