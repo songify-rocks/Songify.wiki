@@ -1,0 +1,1 @@
+Click on File -> Widget. This will open the widget generator in your browser where you can customize the widget to your liking. If the option to upload the song info is not activated, it will ask you to do so. On the widget generator, you can set up the corner radius, icon position, scroll direction, transparency, scroll speed, and whether to use the album cover or not.
