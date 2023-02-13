@@ -1,0 +1,1 @@
+The console window shows the console output of the app. You can use the console to debug issues and see what is going on. The console is attached to the main window by default but can be detached using the button in the top left corner.
