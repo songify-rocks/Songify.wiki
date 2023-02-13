@@ -1,5 +1,4 @@
-### Main Window
-#### Menus
+### Menus
 * File => `Brings up this menu`
   * [Settings](#settings-window) => `Opens the settings window`
   * [Widget](#widget) => `Opens our widget website where you can create your own widget`
@@ -30,11 +29,11 @@
   * [Console](#console-window) => `Opens a consoel window that is attached to the main window and shows some logging information`
 * Dropdown Menu to the top right => `This used to select which player you want to grab information from`
 
-#### Center area
+### Center area
 - In the middle you'll see the current playing song as well as the album cover (if enabled)
 - [☕ Buy Us A Coffee](https://ko-fi.com/overcodetv) => `Links to our Ko-Fi` 
 
-#### Footer
+### Footer
 - The footer will display a number of icons on the lower left which represent the status of services like Twitch Chat / Twitch API / Pubsub / Spotify and web server. 
 - In the middle of the bar are some informations shown
 - On the right side is the current version and a link to our website.
