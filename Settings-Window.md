@@ -4,7 +4,7 @@
   - Behavior
     - Autostart with windows => `Enable or disable autostart with windows`
     - Minimize to system tray => `Enable or disable minimizing the app to the tray`
-    - Open the [queue window ](#queue-window)on startup => `Opens the queue window when the app launches`
+    - Open the [queue window ](https://github.com/songify-rocks/Songify/wiki/Queue-Window)on startup => `Opens the queue window when the app launches`
     - Chrome fetch rate => `The rate in seconds at which the app pulls data from Chrome (this can slow down your browser if its set to 1 second)`
   - Privacy
     - Display account names and profile pictures => `Show or hide account name and profile picture in Songify` 
@@ -12,24 +12,24 @@
     - Color => `Select one of many color accents`
     - Theme switch => `Select between light and dark theme`
 ### Output
-  - Output Direcotry => `Here you can select the directory where Songify saves files such Songify.txt, Artist.txt, Title.txt, cover image etc.`
-  - Output Format (Text file & Widget) => `This dictates what fromat the output has (for the text files and the widget). Possible parameters are: {artist}, {title}, {extra}, {{requested by {req}}}, {url}`
+  - Output Directory => `Here you can select the directory where Songify saves files such Songify.txt, Artist.txt, Title.txt, cover image, etc.`
+  - Output Format (Text file & Widget) => `This dictates what format the output has (for the text files and the widget). Possible parameters are: {artist}, {title}, {extra}, {{requested by {req}}}, {url}`
     - `{{requested by {req}}}` is special because everything inside `{{` and `}}` is only shown if its a song request. `{req}` will insert the name of the person who requested the song. 
-  - Output Format (Twitch Chat) => `Same as the above but only for Twich chat when the command to post the songinfo is used`
-  - Append spaces => `Enabling this will appen spaces at the end of the text file in order to make it visually better when scrolling is enabled. The number of spaces is defined by the input next to it`
+  - Output Format (Twitch Chat) => `Same as the above but only for Twitch chat when the command to post the song info is used`
+  - Append spaces => `Enabling this will append spaces at the end of the text file in order to make it visually better when scrolling is enabled. The number of spaces is defined by the input next to it`
   - Pause Text => `If enabled, Songify will put the text from the textbox next to it as the output if playback is paused`
-  - Upload Song Info => `Uploads the song data to our servers. This needed for the widget and if enabled it will also show the current playing song on the queue website`
+  - Upload Song Info => `Uploads the song data to our servers. This is needed for the widget and if enabled it will also show the current playing song on the queue website`
   - Split Artist and Title => `If enabled Songify will not only produce the Songify.txt file but also separate files for the artist and title`
-  - Download album cover => `Downloads the album cover of the current song. This only works of the data is retreived through the Spotify API`
+  - Download album cover => `Downloads the album cover of the current song. This only works if the data is retrieved through the Spotify API`
 ### Twitch
   - Accounts
     - Login with Twitch => `Opens the website to authenticate with twitch (only visible if not logged in)`
     - Account Name => `The name of the account you want to use for the chat bot`
     - oAuth Token => `The oAuth token of the account you want to use for the chat bot`
     - Channel => `Your Twitch channel name (just the name, not the full URL)`
-    - Autoconnect => `If enabled the chat bot will automatically connect to the channel on startup`
-    - Automatically announce song to chat => `If enabled the chat bot will automatically post the song info to the chat when a song changes`
-    - Limit Twitch activity to only work when stream is live (requires Twitch API) => `If enabled the chat bot will only work when the stream is live`
+    - Autoconnect => `If enabled the chatbot will automatically connect to the channel on startup`
+    - Automatically announce song to chat => `If enabled the chatbot will automatically post the song info to the chat when a song changes`
+    - Limit Twitch activity to only work when the stream is live (requires Twitch API) => `If enabled the chatbot will only work when the stream is live`
     - Configure Bot responses and commands => `Opens the bot config window`
   - Rewards
     - Dropdown Menu => `Select the reward you want to use for song requests (requires Twitch API)`
