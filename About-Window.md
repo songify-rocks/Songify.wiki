@@ -1,0 +1,1 @@
+The about window shows some information about the app and the developers.
