@@ -1,7 +1,7 @@
 There are multiple ways you can set up the song display in OBS. You can use the widget or you can use the text source. 
 - Widget
   - Add a browser source to your scene.
-  - Set the URL to the one from the [widget generator](#setting-up-the-widget).
+  - Set the URL to the one from the [widget generator](https://github.com/songify-rocks/Songify/wiki/Setting-up-the-widget).
   - Set the width and height to 312x64.
 - Source Files (text and image). These files are usually located in the Songify folder.
   - Add a text source and enable `Read from file`.
