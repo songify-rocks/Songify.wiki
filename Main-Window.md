@@ -26,8 +26,8 @@
   * [History Window](https://github.com/songify-rocks/Songify/wiki/History-Window) => `Opens a window that shows your listening history (if enabled)`
   * History Browser => `Opens a website that shows your listening history`
 * View => `Brings up this menu`
-  * [Console](https://github.com/songify-rocks/Songify/wiki/Console-Window) => `Opens a consoel window that is attached to the main window and shows some logging information`
-* Dropdown Menu to the top right => `This used to select which player you want to grab information from`
+  * [Console](https://github.com/songify-rocks/Songify/wiki/Console-Window) => `Opens a console window that is attached to the main window and shows some logging information
+* Dropdown Menu to the top right => `This is used to select which player you want to grab information from`
 
 ### Center area
 - In the middle, you'll see the current playing song as well as the album cover (if enabled)
@@ -37,3 +37,5 @@
 - The footer will display a number of icons on the lower left which represent the status of services like Twitch Chat / Twitch API / Pubsub / Spotify and web server. 
 - In the middle of the bar are some information shown
 - On the right side is the current version and a link to our website.
+
+![main](https://user-images.githubusercontent.com/17164019/224167937-f4384a34-6108-427c-8620-fca4ebebf721.png)
