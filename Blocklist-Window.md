@@ -1,1 +1,3 @@
 The blocklist shows three lists. One is for blocked artists, one for blocked users (chatters), and the last one is for blocked songs. You can add entries to the lists by selecting the type you want to add on the dropdown menu and writing the name of the artist, user, or song that you want to add. If multiple Artists are found you'll see a list with all the results and you can check which one you want to add to the block list. You can remove entries from the lists by right-clicking them and selecting "Delete". 
+
+![Blocklist](https://user-images.githubusercontent.com/17164019/224169565-2bc832a4-4ee6-4e12-8a11-0b846174b92c.png)
