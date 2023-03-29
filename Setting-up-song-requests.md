@@ -1,14 +1,14 @@
 ## Spotify
 In order to have song requests working you need to authenticate to the Spotify API. 
 1. Go to the [Spotify Developer Dashboard](https://developer.spotify.com/dashboard/applications), log in and create a new app.
-2. Once the app is created click on "Edit Settings" and add `http://localhost:4002/auth` to the Redirect URIs (Click ADD and SAVE, that's important!).
-3. Locate the Client ID and Client Secret and copy them.
+2. In the create page, type in an App Name (e.g. Songify), and App Description of your liking and as the Redirect URI `http://localhost:4002/auth`
+3. After creation, click on Settings in the top right, there you'll find the Client ID as well as the Client Secret.
 4. Go to the Songify settings and paste the Client ID and Client Secret into the corresponding fields (Settings -> Spotify).
 5. Hit the switch so it says "Use Own AppID".
 6. Close the settings window, this will prompt for a restart of the app (click yes).
 7. Now go to Settings -> Spotify -> Link to link your Spotify account.
 8. If everything worked it should say "Linked account: Your Spotify username" and show your user profile picture.
-[Video](https://songify.overcode.tv/medai/video/spotify_api.webm)
+![new spotify dashboard](https://user-images.githubusercontent.com/17164019/228561307-5cee4ff9-7bbc-427f-871b-676a43ced940.gif)
 
 
 ## Twitch
