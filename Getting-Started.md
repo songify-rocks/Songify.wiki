@@ -1,2 +1,16 @@
-Download Songify from our Github [here](https://github.com/songify-rocks/Songify/releases/latest). Make sure to download the file called `Songify.zip` as the other files only contain the source code. Once downloaded extract the zip file and run `Songify.exe`. 
-On the first start of the app you will be prompted to link your Spotify account. In order to do so it is advised that you create your own Spotify API Access as explained [here](#linking-spotify). Before you do though, please read the entirety of this document as it contains important information about the app and how to use it.
+### Getting Started
+
+1. **Download Songify**:
+   - Visit our [GitHub page](https://github.com/songify-rocks/Songify/releases/latest).
+   - Download the file named `Songify.zip`. Avoid the other files as they only contain the source code.
+
+2. **Install Songify**:
+   - Extract the contents of the `Songify.zip` file.
+   - Run the `Songify.exe` file.
+
+3. **Link Your Spotify Account**:
+   - Upon first launching the app, you will be prompted to link your Spotify account.
+   - It is recommended to create your own Spotify API Access. Detailed instructions can be found [here](#linking-spotify).
+
+4. **Read the Documentation**:
+   - Before proceeding, please read the entire document to understand important information about the app and how to use it effectively.
