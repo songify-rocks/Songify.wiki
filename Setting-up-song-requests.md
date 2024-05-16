@@ -27,7 +27,7 @@ Make sure you followed the steps above to set up [Spotify](#spotify) and [Twitch
 2. Fill in the title, prompt, and costs of the reward you want to create. Make sure you don't use a name that is already in use by another reward.
 3. Click on "Create Reward".
 4. You'll be redirected to the rewards page of Twitch where you can edit the reward to your liking.
-5. Go back to Songify settings -> twitch -> rewards and click on "Refresh Rewards". Select your newly created reward in the dropdown menu.
+5. Go back to Songify settings -> twitch -> rewards and click on "Refresh Rewards". Select your newly created reward in the dropdown menu and click the "+" button next to it to add it to the list.
 6.  Go to Song Requests and make sure that "Enable SR (Channel Points)" is enabled. If you want to use the command to do song requests make sure that "Enable SR (Command)" is enabled as well.
 7.  If the Twitch chat bot is not connected yet, connect it by clicking on "Connect" in the menu of the main window.
 8.  Now Trigger the reward or use the command to do a song request. If everything worked you should see the song in the queue window as well as a response from the bot in the Twitch chat.
