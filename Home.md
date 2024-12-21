@@ -1,6 +1,6 @@
 Welcome to the Songify wiki!
 
-Table of Contents for Songify v.1.3.9
+Table of Contents for Songify v.1.6.8
 - [Getting Started](https://github.com/songify-rocks/Songify/wiki/Getting-Started)
 - [Setting up song requests](https://github.com/songify-rocks/Songify/wiki/Setting-up-song-requests)
   - [Spotify](https://github.com/songify-rocks/Songify/wiki/Setting-up-song-requests#spotify)
