@@ -18,16 +18,12 @@ To enable song requests, you'll need to authenticate with the Spotify API. Follo
 3. **Configure Spotify in Songify**  
    - Open **Songify** and navigate to **Settings -> Spotify**.  
    - Paste the **Client ID** and **Client Secret** into their respective fields.  
-   - Toggle the switch to enable **Use Own AppID**.  
 
-4. **Restart Songify**  
-   - Close the settings window. You’ll be prompted to restart the app—click **Yes**.  
-
-5. **Link Your Spotify Account**  
-   - After restarting, go to **Settings -> Spotify -> Link** to connect your Spotify account.  
+4. **Link Your Spotify Account**  
+   - Click **Link** to connect your Spotify account.  
    - Log in to your Spotify account if prompted and authorize the app.  
 
-6. **Verify the Setup**  
+5. **Verify the Setup**  
    - If the setup is successful, you’ll see:  
      - **Linked account:** Your Spotify username.  
      - Your Spotify profile picture.  
