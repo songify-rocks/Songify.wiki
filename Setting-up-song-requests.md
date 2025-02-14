@@ -1,7 +1,5 @@
 ## Spotify Setup
 
-To enable song requests, you'll need to authenticate with the Spotify API. Follow these steps:
-
 1. **Create a Spotify Developer App**  
    - Visit the [Spotify Developer Dashboard](https://developer.spotify.com/dashboard/applications) and log in.  
    - Click **Create an App** and provide an **App Name** (e.g., Songify) and a brief description.  
