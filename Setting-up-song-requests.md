@@ -5,7 +5,7 @@
    - Click **Create an App** and provide an **App Name** (e.g., Songify) and a brief description.  
    - For the **Redirect URI**, enter:  
      ```
-     http://localhost:4002/auth
+     http://127.0.0.1:4002/auth
      ```  
    - **Important:** After pasting the Redirect URI, make sure to click **Add**.
    - To create the app click on **SAVE**
