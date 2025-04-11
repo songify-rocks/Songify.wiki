@@ -43,6 +43,6 @@
 - This error indicates that the **Redirect URI** was not added to your Spotify app.  
 - Go to the [Spotify Developer Dashboard](https://developer.spotify.com/dashboard/applications) and add the following Redirect URI:  
   ```
-  http://localhost:4002/auth
+  http://127.0.0.1:4002/auth
   ```
 - **Important:** After adding the Redirect URI, make sure to click **ADD** and then **SAVE**.
