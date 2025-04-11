@@ -4,6 +4,7 @@ Table of Contents for Songify v.1.3.9
   - [Spotify](https://github.com/songify-rocks/Songify/wiki/Setting-up-song-requests#spotify)
   - [Twitch](https://github.com/songify-rocks/Songify/wiki/Setting-up-song-requests#twitch)
   - [Song Requests](https://github.com/songify-rocks/Songify/wiki/Setting-up-song-requests#song-requests)
+- [Settings up YTM Desktop](https://github.com/songify-rocks/Songify/wiki/YouTube-Music-Desktop-Setup)
 - [Setting up the widget](https://github.com/songify-rocks/Songify/wiki/Setting-up-the-widget)
 - [Setting up OBS](https://github.com/songify-rocks/Songify/wiki/Setting-up-OBS)
 - [Troubleshooting](https://github.com/songify-rocks/Songify/wiki/Troubleshooting)
