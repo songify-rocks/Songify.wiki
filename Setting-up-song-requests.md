@@ -18,6 +18,7 @@
 3. **Configure Spotify in Songify**  
    - Open **Songify** and navigate to **Settings -> Spotify**.  
    - Paste the **Client ID** and **Client Secret** into their respective fields.  
+   - Select `127.0.0.1` from the drop down next to the `LINK` button. 
 
 4. **Link Your Spotify Account**  
    - Click **Link** to connect your Spotify account.  
