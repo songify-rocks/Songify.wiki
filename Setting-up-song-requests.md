@@ -16,19 +16,18 @@
 6. Click **Save** to create the app.  
    ![Save App](https://github.com/user-attachments/assets/74affe06-279f-443f-893e-94ced9f1e531)
 
-## **2. Get Your Client ID and Secret**
+## **2. Get Your Client ID**
 
 1. After creating your app, click **Settings** in the top-right corner.  
 2. Copy the **Client ID**.  
-3. Click **View client secret** to reveal and copy your **Client Secret**.  
    ![Client Secret](https://github.com/user-attachments/assets/02468aa4-558c-4077-80b0-2165142ec3d2)
 
 ## **3. Configure Spotify in Songify**
 
 1. Open **Songify** and go to **Settings → Spotify**.  
-2. Paste the **Client ID** and **Client Secret** into the corresponding fields.  
-3. Select `127.0.0.1` from the dropdown next to the **Link** button.  
-   ![Settings](https://github.com/user-attachments/assets/899e6c64-f2a3-4207-8678-84fb3b3b4071)
+2. Paste the **Client ID** into the corresponding field.  
+   ![Songify Client ID](https://github.com/user-attachments/assets/34a82248-2dcc-4b98-b4bc-0a066cde03c1)
+
 
 ## **4. Link Your Spotify Account**
 
@@ -41,7 +40,7 @@
 Once linked successfully, you should see:
 - Your Spotify **username**  
 - Your **profile picture**  
-  ![Verification](https://github.com/user-attachments/assets/c12ca59e-2ef2-4889-a79f-f4462c7a193e)
+  ![Verification](https://github.com/user-attachments/assets/e979d257-f002-4580-b9ae-33256436df25)
 
 # Twitch Setup
 
