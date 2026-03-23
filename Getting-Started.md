@@ -11,10 +11,18 @@ On first launch you may be prompted to link **Spotify**. For a reliable setup, u
 
 ## Main window
 
-- **Menus** — **File** (Settings, Widget, Patch notes, Help, Exit), **Twitch** (login, connect/disconnect bot, bot config), **Song requests** (queue, blocklist, clear queue), **History**, **View** (console).
-- **Player dropdown (top right)** — Choose where Songify reads “now playing” from: Spotify, Windows Playback API, foobar2000, VLC, Browser Companion, or Pear Desktop. See [Music sources](Music-sources).
-- **Center** — Current track and album art (when supported).
-- **Footer** — Status icons (Twitch chat, Twitch API, PubSub, Spotify, web server), info text, version, website link.
+- **Menus**
+  - **File** (Settings, Widget, Patch notes, Help, Exit) 
+  - **Twitch** (login, connect/disconnect bot, bot config)
+  - **Song requests** (queue, blocklist, clear queue)
+  - **History**
+  - **View** (console).
+- **Player dropdown (top right)**
+  - Choose where Songify reads “now playing” from: Spotify, Windows Playback API, foobar2000, VLC, Browser Companion, or Pear Desktop. See [Music sources](Music-sources).
+- **Center**
+  - Current track and album art (when supported).
+- **Footer**
+  - Status icons (Twitch chat, Twitch API, PubSub, Spotify, web server), info text, version, website link.
 
 ---
 
