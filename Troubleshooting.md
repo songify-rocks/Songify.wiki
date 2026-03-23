@@ -1,48 +1,71 @@
-### Troubleshooting Songify
+# Troubleshooting
 
-#### **Songify is not working**
-- Ensure you have the latest version of Songify installed.
-- If Songify won’t start at all, try deleting the entire folder located at: `%localappdata%/Songify.Rocks`
+### Songify won’t start or behaves oddly after an update
 
----
-
-#### **Songify is not showing song info**
-- Verify that your Spotify account is linked to Songify.  
-- You can check this in the **Settings** window or in the bottom-left corner of the main window.
+- Install the [latest release](https://github.com/songify-rocks/Songify/releases/latest).
+- As a last resort, reset local data (this removes settings): delete the folder  
+  `%LocalAppData%\Songify.Rocks`  
+  **Warning:** Backup/export config first if you use **Settings → Config → Export**.
 
 ---
 
-#### **Songify is not showing the song cover**
-- Ensure you have enabled the option to **download album covers** in the settings.
+### No song info
+
+- Confirm the correct **player** is selected (main window dropdown).
+- For **Spotify**, ensure the account is **linked** (Settings → Spotify; status icons in the footer).
+- For **Browser Companion**, try increasing the fetch interval under **Settings → System** to reduce missed updates / CPU load.
 
 ---
 
-#### **Song requests are not working**
-- Song requests require **Spotify Premium**.  
-- Make sure you have followed these setup steps:
-1. [Set up Spotify](https://github.com/songify-rocks/Songify/wiki/Setting-up-song-requests#spotify).  
-2. [Set up Twitch](https://github.com/songify-rocks/Songify/wiki/Setting-up-song-requests#twitch).  
-3. [Set up song requests](#song-requests).  
+### No album cover
+
+- Enable **Download album cover** under **Settings → Output**.
+- Covers need a source that provides art (e.g. Spotify API). Some sources only provide title text.
 
 ---
 
-#### **High CPU usage when grabbing info from Chrome**
-- Songify uses extra CPU resources when grabbing tab titles from Chrome. This is necessary to extract song info.  
-- To reduce CPU usage, try increasing the **Chrome fetch rate** in the settings window.
+### Song requests not working
+
+- **Spotify Premium** is required for Spotify-based requests.
+- Complete [Spotify setup](Spotify-setup) and [Twitch setup](Twitch-setup).
+- Bot must be **connected**; reward/command toggles must be enabled under **Song requests**.
+- See [Song requests](Song-requests).
 
 ---
 
-#### **Error: `INVALID CLIENT: Failed to get client` when linking Spotify**
-- This error means that the **Client ID** and **Client Secret** were not entered correctly.  
-- Double-check that you’ve copied and pasted the values into the correct fields.  
-- If the issue persists, try creating a new app on the [Spotify Developer Dashboard](https://developer.spotify.com/dashboard/applications).
+### High CPU with Browser Companion / Chrome
+
+Songify reads browser tab information on an interval. **Lower the polling rate** (increase seconds between fetches) under **Settings → System → Chrome fetch rate** (or similarly named option).
 
 ---
 
-#### **Error: `INVALID_CLIENT: Invalid redirect URI` when linking Spotify**
-- This error indicates that the **Redirect URI** was not added to your Spotify app.  
-- Go to the [Spotify Developer Dashboard](https://developer.spotify.com/dashboard/applications) and add the following Redirect URI:  
-  ```
-  http://127.0.0.1:4002/auth
-  ```
-- **Important:** After adding the Redirect URI, make sure to click **ADD** and then **SAVE**.
+### `INVALID CLIENT: Failed to get client` (Spotify)
+
+Usually wrong **Client ID** or **Client Secret**. Recreate them on the [Spotify Dashboard](https://developer.spotify.com/dashboard/applications) and paste again under **Settings → Spotify**.
+
+---
+
+### `INVALID_CLIENT: Invalid redirect URI` (Spotify)
+
+Add the redirect URI to your Spotify app (**Edit settings → Redirect URIs → Save**):
+
+`http://127.0.0.1:4002/auth`
+
+If it still fails, also add:
+
+`http://localhost:4002/auth`
+
+See [Spotify setup](Spotify-setup).
+
+---
+
+### Web server won’t start
+
+- Pick a different **port** (another app may be using it).
+- On Windows, check that **Songify** is allowed through the firewall if you access it from another device.
+
+---
+
+### Logs
+
+Logs: `%LocalAppData%\Songify.Rocks\Logs` — attach relevant logs when reporting issues on GitHub or Discord.

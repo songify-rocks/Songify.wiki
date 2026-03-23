@@ -1,26 +1,34 @@
 # Songify wiki
 
-**Songify** is a Windows app for streamers: **now playing** overlays, **Twitch** chat integration, and **Spotify** (and other players) support—including **song requests** via channel points and commands.
+**Songify** is a Windows app for streamers: **now playing** overlays, **Twitch** chat integration, and support for **Spotify** and other players—including **song requests** via channel points and chat commands.
 
-**Download:** [Latest release](https://github.com/songify-rocks/Songify/releases/latest) (use **`Songify.zip`** for the app; other assets may be source-only).
+**Download:** [Latest release](https://github.com/songify-rocks/Songify/releases/latest) — use **`Songify.zip`** for the ready-to-run app (other release assets may be source-only).
 
-**Community:** [Discord](https://discord.gg/H8nd4T4) · **Translations:** [Weblate](https://translate.songify.rocks/projects/songify/songify/)
+**Community:** [Discord](https://discord.gg/H8nd4T4) · **Support:** [Ko-fi](https://ko-fi.com/S6S167PLK) · **Translations:** [Weblate](https://translate.songify.rocks/projects/songify/songify/)
+
+The in-app version is shown in the main window. Release history: [GitHub Releases](https://github.com/songify-rocks/Songify/releases).
 
 ---
 
 ## Documentation
 
-1. [Getting started](Getting-started) — install, first launch, player selection  
-2. [Spotify setup](Spotify-setup) — API app, redirect URI, link account  
-3. [Twitch setup](Twitch-setup) — login, bot, channel  
-4. [Song requests](Song-requests) — rewards, commands, rules  
-5. [Music sources](Music-sources) — Spotify, Windows Playback, foobar2000, VLC, Browser Companion, Pear  
-6. [Pear (YouTube Music)](Pear-YouTube-Music) — Pear Desktop + API server  
-7. [Widget & OBS](Widget-and-OBS) — hosted widget, text files, album art  
-8. [Web server & API](Web-server-and-API) — local JSON + WebSocket  
-9. [Twitch commands](Twitch-commands) — chat commands reference  
-10. [WebSocket commands](WebSocket-commands) — automation reference  
-11. [Songify Premium](Songify-Premium) — optional features & cloud sync  
-12. [Troubleshooting](Troubleshooting) — common fixes  
+1. [Getting started](Getting-started)
+2. [Settings reference](Settings-reference)
+3. [Spotify setup](Spotify-setup)
+4. [Twitch setup](Twitch-setup)
+5. [Song requests](Song-requests)
+6. [Music sources](Music-sources)
+7. [Pear (YouTube Music)](Pear-YouTube-Music)
+8. [YTM Desktop](YTM-Desktop)
+9. [Widget and OBS](Widget-and-OBS)
+10. [Web server and API](Web-server-and-API)
+11. [Twitch commands](Twitch-commands)
+12. [WebSocket commands](WebSocket-commands)
+13. [Songify Premium](Songify-Premium)
+14. [Troubleshooting](Troubleshooting)
 
-*Version numbers in this wiki refer to the [latest GitHub release](https://github.com/songify-rocks/Songify/releases); the in-app version is shown in the main window.*
+---
+
+## Source of truth
+
+These wiki pages are maintained in the main repository under [`docs/wiki/`](https://github.com/songify-rocks/Songify/tree/master/docs/wiki). See [Syncing the wiki](Syncing-the-wiki) for how to publish updates to GitHub.
