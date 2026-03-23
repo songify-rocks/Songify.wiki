@@ -33,15 +33,9 @@
 
 ---
 
-### High CPU with Browser Companion / Chrome
-
-Songify reads browser tab information on an interval. **Lower the polling rate** (increase seconds between fetches) under **Settings → System → Chrome fetch rate** (or similarly named option).
-
----
-
 ### `INVALID CLIENT: Failed to get client` (Spotify)
 
-Usually wrong **Client ID** or **Client Secret**. Recreate them on the [Spotify Dashboard](https://developer.spotify.com/dashboard/applications) and paste again under **Settings → Spotify**.
+Usually wrong **Client ID**. Recreate them on the [Spotify Dashboard](https://developer.spotify.com/dashboard/applications) and paste again under **Settings → Spotify**.
 
 ---
 
@@ -50,10 +44,6 @@ Usually wrong **Client ID** or **Client Secret**. Recreate them on the [Spotify 
 Add the redirect URI to your Spotify app (**Edit settings → Redirect URIs → Save**):
 
 `http://127.0.0.1:4002/auth`
-
-If it still fails, also add:
-
-`http://localhost:4002/auth`
 
 See [Spotify setup](Spotify-setup).
 
