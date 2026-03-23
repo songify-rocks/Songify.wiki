@@ -6,8 +6,7 @@ Songify can drive overlays via a **hosted widget**, **text/image files**, or **c
 
 ## Widget generator
 
-1. In Songify: **File → Widget** (opens the widget site), or open [Widget Generator](https://widget.songify.rocks) directly.
-2. Enable **Upload song info** under **Settings → Output** if the generator prompts for it—widgets and some web features need uploaded metadata.
+In Songify: **File → Widget** (opens the widget site), or open [Widget Generator](https://widget.songify.rocks) directly.
 
 Customize appearance (corners, icon, scroll, transparency, album art, etc.) and copy the generated URL.
 
