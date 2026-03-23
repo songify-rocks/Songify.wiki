@@ -1,18 +1,26 @@
-Welcome to the Songify wiki!
+# Songify wiki
 
-Table of Contents for Songify v.1.6.8
-- [Getting Started](https://github.com/songify-rocks/Songify/wiki/Getting-Started)
-- [Setting up song requests](https://github.com/songify-rocks/Songify/wiki/Setting-up-song-requests)
-  - [Spotify](https://github.com/songify-rocks/Songify/wiki/Setting-up-song-requests#spotify)
-  - [Twitch](https://github.com/songify-rocks/Songify/wiki/Setting-up-song-requests#twitch)
-  - [Song Requests](https://github.com/songify-rocks/Songify/wiki/Setting-up-song-requests#song-requests)
-- [Setting up the widget](https://github.com/songify-rocks/Songify/wiki/Setting-up-the-widget)
-- [Setting up OBS](https://github.com/songify-rocks/Songify/wiki/Setting-up-OBS)
-- [Troubleshooting](https://github.com/songify-rocks/Songify/wiki/Troubleshooting)
-    - [Songify is not working](https://github.com/songify-rocks/Songify/wiki/Troubleshooting#songify-is-not-working)
-    - [Songify is not showing the song info](https://github.com/songify-rocks/Songify/wiki/Troubleshooting#songify-is-not-showing-the-song-info)
-    - [Songify is not showing the song cover](https://github.com/songify-rocks/Songify/wiki/Troubleshooting#songify-is-not-showing-the-song-cover)
-    - [Song requests are not working](https://github.com/songify-rocks/Songify/wiki/Troubleshooting#song-requests-are-not-working)
-    - [Songify uses a lot of CPU when grabbing info from Chrome](https://github.com/songify-rocks/Songify/wiki/Troubleshooting#songify-uses-a-lot-of-cpu-when-grabbing-info-from-chrome)
-    - [INVALID CLIENT: Failed to get client when trying to link my Spotify account](https://github.com/songify-rocks/Songify/wiki/Troubleshooting#invalid-client-failed-to-get-client-when-trying-to-link-my-spotify-account)
-    - [INVALID_CLIENT: Invalid redirect URI when trying to link my Spotify account](https://github.com/songify-rocks/Songify/wiki/Troubleshooting#invalid_client-invalid-redirect-uri-when-trying-to-link-my-spotify-account)
+**Songify** is a Windows app for streamers: **now playing** overlays, **Twitch** chat integration, and **Spotify** (and other players) support—including **song requests** via channel points and commands.
+
+**Download:** [Latest release](https://github.com/songify-rocks/Songify/releases/latest) (use **`Songify.zip`** for the app; other assets may be source-only).
+
+**Community:** [Discord](https://discord.gg/H8nd4T4) · **Translations:** [Weblate](https://translate.songify.rocks/projects/songify/songify/)
+
+---
+
+## Documentation
+
+1. [Getting started](Getting-started) — install, first launch, player selection  
+2. [Spotify setup](Spotify-setup) — API app, redirect URI, link account  
+3. [Twitch setup](Twitch-setup) — login, bot, channel  
+4. [Song requests](Song-requests) — rewards, commands, rules  
+5. [Music sources](Music-sources) — Spotify, Windows Playback, foobar2000, VLC, Browser Companion, Pear  
+6. [Pear (YouTube Music)](Pear-YouTube-Music) — Pear Desktop + API server  
+7. [Widget & OBS](Widget-and-OBS) — hosted widget, text files, album art  
+8. [Web server & API](Web-server-and-API) — local JSON + WebSocket  
+9. [Twitch commands](Twitch-commands) — chat commands reference  
+10. [WebSocket commands](WebSocket-commands) — automation reference  
+11. [Songify Premium](Songify-Premium) — optional features & cloud sync  
+12. [Troubleshooting](Troubleshooting) — common fixes  
+
+*Version numbers in this wiki refer to the [latest GitHub release](https://github.com/songify-rocks/Songify/releases); the in-app version is shown in the main window.*
