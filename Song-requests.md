@@ -17,7 +17,7 @@ Viewers can request songs via **Twitch channel points** and/or **chat commands**
 
 1. In **Settings → Rewards**, use **Create new reward** (or select an existing compatible reward).
 2. Adjust the reward on the Twitch dashboard if needed.
-3. **Refresh rewards** in Songify and select the reward in the dropdown.
+3. **Refresh rewards** in Songify and select the action for that reward in the dropdown.
 4. Enable **song requests via channel points** under Song requests settings.
 
 Rewards created through Songify can work with **automatic refunds** under conditions you configure (refund section in settings).
@@ -26,7 +26,7 @@ Rewards created through Songify can work with **automatic refunds** under condit
 
 ## Chat command requests
 
-The default song request command is **`!ssr`** (configurable under **Bot commands**). Enable the command and set user levels, cooldowns, and per-user limits in Songify settings.
+The default song request command is **`!ssr`** (configurable under **Commands**). Enable the command and set user levels by right-clicking the command. Cooldowns, and per-user limits in SongRequest settings.
 
 Full command list: [Twitch commands](Twitch-commands).
 
@@ -34,7 +34,7 @@ Full command list: [Twitch commands](Twitch-commands).
 
 ## Queue window
 
-**Song requests → Queue** shows pending requests. Removing an entry in Songify does not always remove the same item from Spotify’s own queue—behavior depends on version and player; treat the in-app queue as Songify’s request list.
+**Song requests → Queue** shows pending requests. Removing an entry in Songify does not directly remove the same item from Spotify’s queue. It will be marked in an internal list and skipped after it starts playing. Treat the in-app queue as Songify’s request list.
 
 ---
 
