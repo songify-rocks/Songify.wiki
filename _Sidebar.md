@@ -21,5 +21,8 @@
 - [Songify Premium](Songify-Premium)
 - [Troubleshooting](Troubleshooting)
 
+**Songify on Linux**
+- [Bazzite](Songify-on-Linux)
+
 **Maintainers**
 - [Syncing the wiki](Syncing-the-wiki)
