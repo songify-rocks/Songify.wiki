@@ -1,5 +1,3 @@
-# Spotify fetching, Test Mode, and live gating
-
 ## Default behavior (gating off)
 
 **By default, live/Test Mode gating is turned off:** **Bypass live/TestMode gating** is **enabled** in **Settings → Spotify**.
