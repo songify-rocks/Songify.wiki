@@ -20,6 +20,7 @@
 - [WebSocket commands](WebSocket-commands)
 - [Songify Premium](Songify-Premium)
 - [Troubleshooting](Troubleshooting)
+- [Spotify Test Mode & Fetch Gating](https://github.com/songify-rocks/Songify/wiki/Spotify-fetching,-Test-Mode,-and-live-gating)
 
 **Songify on Linux**
 - [Bazzite](Songify-on-Linux)
