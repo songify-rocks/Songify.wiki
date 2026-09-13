@@ -1,8 +1,15 @@
 # Troubleshooting
 
+### Updating from 1.8.x to 2.0
+
+Hosted widgets, recap, and cloud sync need a **Songify API token**. History converts from `history.shr` to `history.yaml`. Full steps: [Migrating from 1.8](Migrating-from-1.8).
+
+---
+
 ### Songify won’t start or behaves oddly after an update
 
 - Install the [latest release](https://github.com/songify-rocks/Songify/releases/latest).
+- Coming from 1.8: [Migrating from 1.8](Migrating-from-1.8).
 - As a last resort, reset local data (this removes settings): delete the folder  
   `%LocalAppData%\Songify.Rocks`  
   **Warning:** Backup/export config first if you use **Settings → Config → Export**.
@@ -33,9 +40,15 @@
 
 ---
 
+### High CPU with Browser Companion / Chrome
+
+Songify reads browser tab information on an interval. **Lower the polling rate** (increase seconds between fetches) under **Settings → System → Chrome fetch rate** (or similarly named option).
+
+---
+
 ### `INVALID CLIENT: Failed to get client` (Spotify)
 
-Usually wrong **Client ID**. Recreate them on the [Spotify Dashboard](https://developer.spotify.com/dashboard/applications) and paste again under **Settings → Spotify**.
+Usually wrong **Client ID** or **Client Secret**. Recreate them on the [Spotify Dashboard](https://developer.spotify.com/dashboard/applications) and paste again under **Settings → Spotify**.
 
 ---
 
@@ -45,6 +58,10 @@ Add the redirect URI to your Spotify app (**Edit settings → Redirect URIs → 
 
 `http://127.0.0.1:4002/auth`
 
+If it still fails, also add:
+
+`http://localhost:4002/auth`
+
 See [Spotify setup](Spotify-setup).
 
 ---
@@ -52,7 +69,7 @@ See [Spotify setup](Spotify-setup).
 ### Web server won’t start
 
 - Pick a different **port** (another app may be using it).
-- On Windows, check that **Songify** is allowed through the firewall if you access it from another device.
+- For another device on the LAN: run Songify as administrator (it binds the LAN IP and adds a TCP firewall rule for the port). Localhost does not need a firewall rule.
 
 ---
 

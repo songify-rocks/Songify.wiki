@@ -21,13 +21,23 @@ http://127.0.0.1:4002/auth
 
 Click **Add**, then **Save**.
 
+If linking still fails, also add:
+
+```
+http://localhost:4002/auth
+```
+
+Spotify treats `localhost` and `127.0.0.1` as different redirect URIs. Songify listens on port **4002** for the OAuth callback.
+
 ---
 
 ## 3. Enter credentials in Songify
 
 1. Open **Settings → Spotify**.
-2. Paste **Client ID**.
-3. Click **Link** and complete the browser login.
+2. Paste **Client ID** and **Client Secret**.
+3. Enable **Use own App ID** (recommended).
+4. Restart Songify if prompted.
+5. Click **Link** and complete the browser login.
 
 You should see your linked Spotify account in settings when successful.
 

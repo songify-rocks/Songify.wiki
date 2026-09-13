@@ -8,7 +8,7 @@ Use the **player dropdown** on the main window to choose where Songify reads “
 | **Windows Playback API** | Anything exposing metadata through Windows’ media session (many desktop players). |
 | **foobar2000** | Title via foobar2000 integration. |
 | **VLC** | VLC media player window/title integration. |
-| ~**Browser Companion**~ | ~TBA~ |
+| **Browser Companion** | Reads from supported browser tabs (can use more CPU at high refresh rates—adjust **Chrome fetch rate** under **Settings → System**). |
 | **Pear Desktop** | YouTube Music via [Pear Desktop](https://github.com/pear-devs/pear-desktop); supports Pear-backed requests. See [Pear (YouTube Music)](Pear-YouTube-Music). |
 
 ---
@@ -29,3 +29,4 @@ Use the **player dropdown** on the main window to choose where Songify reads “
 
 - [Spotify setup](Spotify-setup)
 - [Pear (YouTube Music)](Pear-YouTube-Music)
+- [YTM Desktop](YTM-Desktop) (alternative YouTube Music desktop client)

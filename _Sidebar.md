@@ -2,6 +2,7 @@
 
 **Setup**
 - [Getting started](Getting-Started)
+- [Migrating from 1.8](Migrating-from-1.8)
 - [Settings reference](Settings-reference)
 - [Spotify setup](Spotify-setup)
 - [Twitch setup](Twitch-setup)
@@ -10,20 +11,19 @@
 **Players & integrations**
 - [Music sources](Music-sources)
 - [Pear (YouTube Music)](Pear-YouTube-Music)
+- [YTM Desktop](YTM-Desktop)
 
 **Stream overlay**
 - [Widget and OBS](Widget-and-OBS)
 - [Web server and API](Web-server-and-API)
+- [WebSocket commands](WebSocket-commands)
+- [WebSocket data stream](WebSocket-data)
 
 **Reference**
 - [Twitch commands](Twitch-commands)
-- [WebSocket commands](WebSocket-commands)
 - [Songify Premium](Songify-Premium)
+- [YouTube Data API key](YouTube-Data-API-Key)
 - [Troubleshooting](Troubleshooting)
-- [Spotify Test Mode & Fetch Gating](https://github.com/songify-rocks/Songify/wiki/Spotify-fetching,-Test-Mode,-and-live-gating)
-
-**Songify on Linux**
-- [Bazzite](Songify-on-Linux)
 
 **Maintainers**
 - [Syncing the wiki](Syncing-the-wiki)
