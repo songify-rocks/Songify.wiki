@@ -6,10 +6,6 @@ What’s new in the release: [Songify 2.0 patch notes](https://github.com/songif
 
 Settings and listening history migrate automatically. Overlays that read `Songify.txt` / `cover.png` keep working. A few 1.8 habits change — those are listed here.
 
-> **Screenshot:** `hero-home.png`  
-> 2.0 Home after a successful upgrade: now playing, sidebar, status bar.  
-> ![Home](./screenshots/2.0/hero-home.png)
-
 ---
 
 ## Before you update
@@ -35,10 +31,6 @@ Widget upload, the online queue, recap, YouTube metadata helper, and cloud sync 
 
 **Without a token:** local files (`Songify.txt`, `cover.png`) and the **local web server** still work. Hosted widgets, the online queue page, song upload, cloud settings, and recap will not.
 
-> **Screenshot:** `migration-api-token.png`  
-> Settings → System with Songify token field, or Home checklist “Add Songify token” step.  
-> ![Songify API token](./screenshots/2.0/migration-api-token.png)
-
 ### 2. Confirm Spotify and Twitch
 
 Tokens, Client ID, and Client Secret from 1.8 usually carry over.
@@ -46,10 +38,6 @@ Tokens, Client ID, and Client Secret from 1.8 usually carry over.
 - Status bar dots should go green after a few seconds.
 - If they stay red, use **Help → Getting started** or click the **Spotify / Twitch** status buttons.
 - Spotify still uses **your** Client ID and Secret (same as 1.8).
-
-> **Screenshot:** `status-bar-connected.png`  
-> Footer with Twitch API, Twitch chat, Spotify, Pear, and web server as clickable icons.  
-> ![Status bar](./screenshots/2.0/status-bar-connected.png)
 
 ### 3. Confirm OBS
 
@@ -64,10 +52,6 @@ Point OBS at the **same output folder** as before:
 | `canvas.mp4` | **New, optional** — Spotify canvas, if canvas download is on |
 
 **Download album cover** is always on in 2.0. There is no toggle anymore.
-
-> **Screenshot:** `settings-output.png`  
-> Settings → Output: folder, format placeholders, canvas option.  
-> ![Output settings](./screenshots/2.0/settings-output.png)
 
 ### 4. Hosted widget
 
@@ -85,10 +69,6 @@ If you use a Browser source on songify.rocks / widget.songify.rocks:
 - Stream recap lives on [songify.rocks/recap](https://songify.rocks/recap) (Premium).
 - The in-app **History** page is local only (calendar).
 
-> **Screenshot:** `history-calendar.png`  
-> History page with calendar days that have plays.  
-> ![History](./screenshots/2.0/history-calendar.png)
-
 ### 6. Updates channel
 
 **“Get beta updates”** is gone. Use **Settings → System → Release channel**:
@@ -100,10 +80,6 @@ If you use a Browser source on songify.rocks / widget.songify.rocks:
 | **Dev (Unstable)** | Cutting-edge builds |
 
 If you had “Get beta updates” **on** in 1.8, you are on **Beta** automatically.
-
-> **Screenshot:** `settings-release-channel.png`  
-> Settings → System → Release channel dropdown.  
-> ![Release channel](./screenshots/2.0/settings-release-channel.png)
 
 ---
 
@@ -159,10 +135,6 @@ Cloud restore can be **blocked** if the snapshot’s schema is newer than this b
 
 ## Where things moved (1.8.13 → 2.0)
 
-> **Screenshot:** `nav-sidebar.png`  
-> Left navigation: Home, Queue, Blocklists, History, Users, Settings, Help, About. Collapsed icons with tooltip.  
-> ![Navigation](./screenshots/2.0/nav-sidebar.png)
-
 | 1.8.13 | 2.0 |
 |--------|-----|
 | Center of the main window (now playing) | **Home** |
@@ -182,10 +154,6 @@ Cloud restore can be **blocked** if the snapshot’s schema is newer than this b
 Settings tabs are the same ideas (System, Appearance, Output, Twitch, Rewards, Song requests, Bot commands, Spotify, YouTube, Web server, Config) in a cleaner layout.
 
 Bot responses are one catalog: edit, reset, and preview in one place.
-
-> **Screenshot:** `settings-overview.png`  
-> Settings with tabs and a typical Twitch or Appearance page.  
-> ![Settings](./screenshots/2.0/settings-overview.png)
 
 ---
 
@@ -214,21 +182,6 @@ Report anything that worked in **1.8.13** and does not in 2.0:
 - [Discord](https://discord.gg/H8nd4T4)
 
 Attach logs from `%LocalAppData%\Songify.Rocks\Logs` (**Help → Log folder**).
-
----
-
-## Screenshot checklist
-
-| File | What to capture |
-|------|-----------------|
-| `hero-home.png` | Home after upgrade |
-| `migration-api-token.png` | Token field (Settings or checklist) |
-| `status-bar-connected.png` | Footer icons, connected |
-| `settings-output.png` | Output folder + canvas |
-| `history-calendar.png` | History calendar |
-| `settings-release-channel.png` | Release channel |
-| `nav-sidebar.png` | Sidebar expanded and/or collapsed + tooltip |
-| `settings-overview.png` | Settings chrome |
 
 ---
 
