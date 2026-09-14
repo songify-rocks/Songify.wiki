@@ -11,7 +11,6 @@
 **Players & integrations**
 - [Music sources](Music-sources)
 - [Pear (YouTube Music)](Pear-YouTube-Music)
-- [YTM Desktop](YTM-Desktop)
 
 **Stream overlay**
 - [Widget and OBS](Widget-and-OBS)
