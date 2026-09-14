@@ -21,6 +21,8 @@ http://127.0.0.1:4002/auth
 
 Click **Add**, then **Save**.
 
+<img width="756" height="155" alt="image" src="https://github.com/user-attachments/assets/7ff8665f-ac1f-4027-9860-b177179c7755" />
+
 ---
 
 ## 3. Enter credentials in Songify
