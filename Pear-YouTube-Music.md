@@ -42,4 +42,3 @@ Song requests through Songify in Pear mode use the Pear/YouTube pipeline as impl
 ## See also
 
 - [Music sources](Music-sources)
-- [YTM Desktop](YTM-Desktop) if you use the alternative **YTM Desktop** app instead
